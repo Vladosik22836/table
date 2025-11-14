@@ -1,0 +1,22 @@
+table {
+    width: 70%;
+    border-collapse: collapse;
+
+}
+
+th, td {
+    border: 1px solid #ddd;
+    text-align: center;
+
+}
+
+th {
+    background-color: rgb(78, 114, 121);
+    color: aliceblue;
+}
+.row-odd {
+    background-color: rgb(233, 185, 29);
+}
+.www {
+    background-color: blueviolet;
+}
